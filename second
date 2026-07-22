@@ -67,7 +67,7 @@
 
     +91-9661330382 \hspace{0.4em}\textbar\hspace{0.4em}
     Bangalore \hspace{0.4em}\textbar\hspace{0.4em}
-    \href{mailto:supreetkumar32@gmail.com}{\underline{supreetkumar32@gmail.com}}
+    \href{mailto:supreetkumar32@gmail.com}{\underline{supreetkumar32work@gmail.com}}
     \hspace{0.4em}\textbar\hspace{0.4em}
     \href{https://www.linkedin.com/in/supreet-kumar-6ba8071b7/}{\underline{LinkedIn}}
     \hspace{0.4em}\textbar\hspace{0.4em}
@@ -77,14 +77,14 @@
 
 %-----------SUMMARY-----------
 \section{Summary}
-Backend Software Engineer with experience in Java, Spring Boot, and Microservices architecture. Skilled in designing and developing scalable REST APIs and database optimization with PostgreSQL and Hibernate.
+Backend Software Engineer with 3+ YOE in Java, Spring Boot, and Microservices architecture. Skilled in designing and developing scalable REST APIs, integrating databases with JPA/Hibernate and optimizing logic.
 
 %-----------EDUCATION-----------
 \section{Education}
 \resumeSubHeadingListStart
   \resumeSubheading
     {Bachelor of Engineering in Information Science}{Graduated: 2023}
-    {Bangalore Institute of Technology}{CGPA: 9.1 / 10}
+    {Bangalore Institute of Technology, Bangalore}{CGPA: 9.1 / 10}
 \resumeSubHeadingListEnd
 
 %-----------SKILLS-----------
@@ -92,7 +92,7 @@ Backend Software Engineer with experience in Java, Spring Boot, and Microservice
 \textbf{Languages:} Java, JavaScript, HTML, CSS, SQL  \\
 \textbf{Frameworks:} Spring Boot, Spring MVC, Spring Data JPA, Hibernate, Spring Security, Kafka  \\
 \textbf{Backend:} RESTful APIs, Microservices \\
-\textbf{Database:} PostgreSQL \\
+\textbf{Database:} PostgreSQL, MySQL \\
 %\textbf{Messaging:} Apache Kafka \\
 \textbf{Tools \& Platforms:} Git, Bitbucket, Jira, Postman, Swagger, Docker, Maven, Selenium
 
@@ -151,4 +151,3 @@ Backend Software Engineer with experience in Java, Spring Boot, and Microservice
 \end{itemize}
 
 \end{document}
- 
